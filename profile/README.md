@@ -6,4 +6,6 @@ Our goal is a robot that builds a model of the world that it can trust and act o
 
 ![spatial AI](https://img.shields.io/badge/spatial%20AI-24292f?style=flat-square) ![geometric foundation models](https://img.shields.io/badge/geometric%20foundation%20models-24292f?style=flat-square) ![probabilistic state estimation](https://img.shields.io/badge/probabilistic%20state%20estimation-24292f?style=flat-square) ![distributed inference](https://img.shields.io/badge/distributed%20inference-24292f?style=flat-square) ![scene representations](https://img.shields.io/badge/scene%20representations-24292f?style=flat-square) ![world models](https://img.shields.io/badge/world%20models-24292f?style=flat-square) ![embodied perception](https://img.shields.io/badge/embodied%20perception-24292f?style=flat-square)
 
+On this page, you will find our open-source software.
+
 Website: [rvp-group.net](https://www.rvp-group.net)
